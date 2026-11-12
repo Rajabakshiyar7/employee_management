@@ -26,7 +26,7 @@ function Navbar() {
                     className="navbar-logout"
                     onClick={handleLogout}
                 >
-                    Logout
+                    login
                 </button>
             </div>
         </nav>
